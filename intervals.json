@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-11-28T21:23:44.128743",
+  "generated_at": "2026-11-29T02:30:59.926506",
   "version": "3.109",
   "script_hash": "f54c8dd00126",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i209938366",
-      "date": "2026-11-14",
-      "type": "VirtualRide",
-      "name": "\u6709\u6c27\u8010\u529b \u00b7 2\u5c0f\u65f6 \u00b7 70% FTP",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 6650,
-          "avg_power": 113,
-          "max_power": 221,
-          "avg_hr": 140,
-          "max_hr": 155,
-          "avg_cadence": 95.06476,
-          "zone": 2,
-          "training_load": 87.9075,
-          "decoupling": 2.4232337
-        }
-      ]
-    },
     {
       "activity_id": "i210350369",
       "date": "2026-11-15",
