@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:30:05.739833",
+  "generated_at": "2026-12-04T08:22:09.766475",
   "version": "3.109",
   "script_hash": "f54c8dd00126",
   "scan_hours": 72,
@@ -3691,6 +3691,78 @@
           "zone": 2,
           "training_load": 5.4752665,
           "decoupling": -3.3693094
+        }
+      ]
+    },
+    {
+      "activity_id": "i217802647",
+      "date": "2026-12-03",
+      "type": "VirtualRide",
+      "name": "\u4e73\u9178\u9608\u503c",
+      "interval_summary": [
+        "1x 8m44s 176w",
+        "1x 3m1s 175w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1216,
+          "avg_power": 120,
+          "max_power": 244,
+          "avg_hr": 139,
+          "max_hr": 149,
+          "avg_cadence": 91.4281,
+          "zone": 2,
+          "training_load": 12.904574
+        },
+        {
+          "type": "WORK",
+          "label": "524s@176w83rpm",
+          "duration_secs": 524,
+          "avg_power": 176,
+          "max_power": 246,
+          "avg_hr": 164,
+          "max_hr": 172,
+          "avg_cadence": 82.82633,
+          "zone": 5,
+          "training_load": 16.362059,
+          "decoupling": 6.844729
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 249,
+          "avg_power": 162,
+          "max_power": 215,
+          "avg_hr": 150,
+          "max_hr": 172,
+          "avg_cadence": 61.580647,
+          "zone": 4,
+          "training_load": 1.4439768
+        },
+        {
+          "type": "WORK",
+          "label": "181s@175w65rpm",
+          "duration_secs": 181,
+          "avg_power": 175,
+          "max_power": 232,
+          "avg_hr": 158,
+          "max_hr": 169,
+          "avg_cadence": 65.33149,
+          "zone": 5,
+          "training_load": 5.3352175,
+          "decoupling": 9.567573
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1113,
+          "avg_power": 103,
+          "max_power": 239,
+          "avg_hr": 144,
+          "max_hr": 171,
+          "avg_cadence": 83.03568,
+          "zone": 2,
+          "training_load": 12.084411,
+          "decoupling": 5.6026573
         }
       ]
     }
