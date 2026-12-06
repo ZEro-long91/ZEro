@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:14:56.803669",
+  "generated_at": "2026-12-06T21:21:52.861266",
   "version": "3.109",
   "script_hash": "f54c8dd00126",
   "scan_hours": 72,
@@ -4294,6 +4294,54 @@
           "zone": 1,
           "training_load": 10.619393,
           "decoupling": -25.341892
+        }
+      ]
+    },
+    {
+      "activity_id": "i219060126",
+      "date": "2026-12-06",
+      "type": "VirtualRide",
+      "name": "LT1 alphaHRV 40min",
+      "interval_summary": [
+        "1x 10m1s 150w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 724,
+          "avg_power": 111,
+          "max_power": 196,
+          "avg_hr": 131,
+          "max_hr": 145,
+          "avg_cadence": 86.57143,
+          "zone": 2,
+          "training_load": 8.497412,
+          "decoupling": -16.130249
+        },
+        {
+          "type": "WORK",
+          "label": "601s@150w86rpm",
+          "duration_secs": 601,
+          "avg_power": 150,
+          "max_power": 240,
+          "avg_hr": 150,
+          "max_hr": 161,
+          "avg_cadence": 86.36606,
+          "zone": 4,
+          "training_load": 13.813689,
+          "decoupling": -5.066617
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 9,
+          "avg_power": 29,
+          "max_power": 154,
+          "avg_hr": 159,
+          "max_hr": 161,
+          "avg_cadence": 97.0,
+          "zone": 1,
+          "training_load": 0.19074793,
+          "decoupling": 95.53509
         }
       ]
     }
