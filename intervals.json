@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:58:25.439934",
+  "generated_at": "2026-12-06T13:14:56.803669",
   "version": "3.109",
   "script_hash": "f54c8dd00126",
   "scan_hours": 72,
@@ -4273,6 +4273,27 @@
           "zone": 1,
           "training_load": 0.17938924,
           "decoupling": 100.0
+        }
+      ]
+    },
+    {
+      "activity_id": "i219039536",
+      "date": "2026-12-06",
+      "type": "VirtualRide",
+      "name": "LT1 alphaHRV 40min",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1495,
+          "avg_power": 81,
+          "max_power": 160,
+          "avg_hr": 122,
+          "max_hr": 133,
+          "avg_cadence": 88.13846,
+          "zone": 1,
+          "training_load": 10.619393,
+          "decoupling": -25.341892
         }
       ]
     }
