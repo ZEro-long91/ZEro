@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:42:41.486608",
+  "generated_at": "2026-12-10T18:58:26.695405",
   "version": "3.109",
   "script_hash": "f54c8dd00126",
   "scan_hours": 72,
@@ -2659,6 +2659,105 @@
           "decoupling": 43.112537
         }
       ]
+    },
+    {
+      "activity_id": "i220866823",
+      "date": "2026-12-10",
+      "type": "VirtualRide",
+      "name": "LT1 Endurance 75",
+      "interval_summary": [
+        "1x 1h1m 136w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 566,
+          "avg_power": 100,
+          "max_power": 187,
+          "avg_hr": 122,
+          "max_hr": 136,
+          "avg_cadence": 84.67491,
+          "zone": 2,
+          "training_load": 5.820235,
+          "decoupling": -11.258468,
+          "avg_dfa_a1": 1.1757495
+        },
+        {
+          "type": "WORK",
+          "label": "3706s@136w92rpm",
+          "duration_secs": 3706,
+          "avg_power": 136,
+          "max_power": 226,
+          "avg_hr": 152,
+          "max_hr": 164,
+          "avg_cadence": 92.10119,
+          "zone": 3,
+          "training_load": 70.079895,
+          "decoupling": 4.3345523,
+          "avg_dfa_a1": 0.9158442
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 233,
+          "avg_power": 98,
+          "max_power": 167,
+          "avg_hr": 147,
+          "max_hr": 158,
+          "avg_cadence": 96.56223,
+          "zone": 2,
+          "training_load": 2.4436421,
+          "decoupling": 10.778788,
+          "avg_dfa_a1": 0.934781
+        }
+      ],
+      "dfa": {
+        "avg": 0.977,
+        "p25": 0.794,
+        "p50": 0.903,
+        "p75": 1.094,
+        "tiz_below_lt1": {
+          "secs": 1498,
+          "pct": 34.2,
+          "avg_hr": 141,
+          "avg_watts": 124
+        },
+        "tiz_lt1_transition": {
+          "secs": 2225,
+          "pct": 50.8,
+          "avg_hr": 154,
+          "avg_watts": 136
+        },
+        "tiz_transition_lt2": {
+          "secs": 656,
+          "pct": 15.0,
+          "avg_hr": 156,
+          "avg_watts": 134
+        },
+        "tiz_above_lt2": null,
+        "drift": {
+          "first_third_avg": 1.212,
+          "last_third_avg": 0.84,
+          "delta": -0.372,
+          "interpretable": true
+        },
+        "lt1_crossing": {
+          "secs_in_band": 503,
+          "avg_hr": 150,
+          "avg_watts": 134
+        },
+        "lt2_crossing": {
+          "secs_in_band": 2,
+          "avg_hr": null,
+          "avg_watts": null
+        },
+        "quality": {
+          "valid_secs": 4379,
+          "total_secs": 4505,
+          "valid_pct": 97.2,
+          "artifact_rate_avg": 0.02,
+          "sufficient": true
+        }
+      }
     }
   ]
 }
